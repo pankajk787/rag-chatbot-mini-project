@@ -1,0 +1,25 @@
+{
+  "name": "company-rag-chatbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "chat": "node --env-file=.env .\\chat.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@langchain/community": "^0.3.55",
+    "@langchain/core": "^0.3.75",
+    "@langchain/google-genai": "^0.2.18",
+    "@langchain/openai": "^0.6.12",
+    "@langchain/pinecone": "^0.2.0",
+    "@langchain/textsplitters": "^0.1.0",
+    "@pinecone-database/pinecone": "^6.1.2",
+    "dotenv": "^17.2.3",
+    "groq-sdk": "^0.33.0",
+    "pdf-parse": "^1.1.1"
+  }
+}
